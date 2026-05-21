@@ -9,7 +9,7 @@ import { useLocalSession } from "@/lib/local-session";
 
 const navigation = [
   { label: "Ringkasan", href: "/dashboard" },
-  { label: "Layanan", href: "/dashboard/layanan" },
+  { label: "Ajukan Pelayanan", href: "/dashboard/layanan" },
   { label: "Pengajuan", href: "/dashboard/pengajuan" },
   { label: "Aktivitas", href: "/dashboard/aktivitas" },
 ];
